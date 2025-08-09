@@ -1,0 +1,14 @@
+SMAP
+DynemicMap_jsp.java
+JSP
+*S JSP
+*F
++ 0 DynemicMap.jsp
+DynemicMap.jsp
++ 1 header.html
+header.html
+*L
+1,23:50
+1#1,8:73
+23#0,45:81
+*E

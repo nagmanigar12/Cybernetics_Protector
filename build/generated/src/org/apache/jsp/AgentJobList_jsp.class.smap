@@ -1,0 +1,24 @@
+SMAP
+AgentJobList_jsp.java
+JSP
+*S JSP
+*F
++ 0 AgentJobList.jsp
+AgentJobList.jsp
++ 1 chief.html
+chief.html
+*L
+1,191:51
+193,2:244
+194,15:246
+1#1,9:261
+208#0,53:270
+261,12:324
+272,2:336
+274:338,6
+275:344
+276,10:345,3
+286,2:375
+289,6:379
+294,14:385
+*E

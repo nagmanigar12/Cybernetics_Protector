@@ -1,0 +1,20 @@
+SMAP
+FaqList_jsp.java
+JSP
+*S JSP
+*F
++ 0 FaqList.jsp
+FaqList.jsp
++ 1 agent.html
+agent.html
+*L
+1,26:51
+1#1,9:77
+26#0,29:86
+55,12:116
+66,2:128
+68,3:130,3
+71,3:139
+75,6:144
+80,14:150
+*E
